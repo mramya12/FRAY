@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated FRAY output
+fray-demo/
+demo-output/
+reports/
+output/
+
+# Local forensic laboratory data
+fray-lab/
+autopsy-cases/
+case-data/
+
+# Disk images and forensic acquisition files
+*.img
+*.dd
+*.raw
+*.e01
+*.E01
+*.body
+
+# Archives and local secrets
+*.zip
+.env
+
+# Operating system files
+.DS_Store
